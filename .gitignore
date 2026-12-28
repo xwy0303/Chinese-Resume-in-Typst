@@ -1,0 +1,10 @@
+# 仅发布模板和通用资源；简历原件、照片与生成产物保留在本地。
+/*
+!/.gitignore
+!/template.typ
+!/icons/
+/icons/*
+!/icons/*.svg
+!/.github/
+/.github/*
+!/.github/README.md
